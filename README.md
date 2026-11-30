@@ -1,4 +1,4 @@
-# CIPHER//LAB
+# Cipher-Lab
 
 A free, browser-based cipher encoder and decoder. No account, server, libraries, or build step required.
 
